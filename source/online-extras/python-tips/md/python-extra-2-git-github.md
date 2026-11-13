@@ -17,7 +17,7 @@ jupyter:
 <!-- #endregion -->
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
-This appendix provides an introduction to version control using Git and some step-by-step instructions about how to record changes to our files using Git and GitHub.
+This section provides an introduction to version control using Git and some step-by-step instructions about how to record changes to our files using Git and GitHub.
 <!-- #endregion -->
 
 <!-- #region editable=true raw_mimetype="" slideshow={"slide_type": ""} -->
@@ -301,6 +301,6 @@ More information about using Git and GitHub can be found at the following links:
 
 - [GitHub for Beginners YouTube playlist](https://www.youtube.com/playlist?list=PL0lo9MOBetEFcp4SCWinBdpml9B2U25-f)
 - [Git and GitHub learning resources](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
-- [Tutorial on additional features of GitHub not covered in this appendix](https://guides.github.com/activities/hello-world/)
+- [Tutorial on additional features of GitHub not covered in this section](https://guides.github.com/activities/hello-world/)
 - [GeeksForGeeks post: "What is GitHub and How to Use It?"](https://www.geeksforgeeks.org/what-is-github-and-how-to-use-it/)
 <!-- #endregion -->
