@@ -110,7 +110,6 @@ The book consists of 4 parts:
    :hidden:
 
    back-matter/appendix-a
-   back-matter/appendix-b
 
 .. toctree::
    :maxdepth: 2
