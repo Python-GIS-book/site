@@ -60,22 +60,22 @@ Technically, the built-in functions belong to a module called `builtins`.
 
 ### Renaming imported modules
 
-We can also rename modules when they are imported, which can be helpful when using modules with longer names. Let's import the `math` module, but rename it to `m` using the format `import module as name`. Then we can using the `sqrt` function from the math library and check the type of our module named `m`.
+We can also rename modules when they are imported, which can be helpful when using modules with longer names. Let's import the `numpy` module, but rename it to `np` using the format `import module as name`. Then we can using the `sqrt` function from the NumPy library and check the type of our module named `np`.
 
 ```python
-import math as m
+import numpy as np
 ```
 
 ```python
-m.sqrt(49)
+np.sqrt(49)
 ```
 
 ```python
-type(m)
+type(np)
 ```
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
-Here, we imported the `math` module with the name `m` instead of `math`. We will see other examples later in the first part of this book where using an alternate name is rather useful. For example, in the next chapter we will start using the `pandas` library for data analysis. It is customary to import pandas as `pd`.
+Here, we imported the `numpy` module with the name `np` instead of `numpy`. We will see other examples later in the first part of this book where using an alternate name is rather useful. For example, in the next chapter we will start using the `pandas` library for data analysis. It is customary to import pandas as `pd`.
 <!-- #endregion -->
 
 ```python editable=true slideshow={"slide_type": ""}
@@ -95,7 +95,7 @@ sqrt(121)
 ```
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
-Though this can be useful, it has two major drawbacks: (1) the imported function could conflict with other built-in or imported function names, and (2) you lose the information about which module contains the imported function. Thus, you should only do this when you truly need to.
+Though this can be useful, it has two major drawbacks: (1) the imported function could conflict with other built-in or imported function names (the `sqrt()` function from NumPy, for example), and (2) you lose the information about which module contains the imported function. Thus, you should only do this when you truly need to.
 <!-- #endregion -->
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
@@ -179,16 +179,15 @@ __future__          cligj               linkify_it          rvlib
 <!-- #endregion -->
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
-## Best practices for using modules
+## Guidelines for using modules
 
-Finally, here are a few tips for using modules in your Python programs:
+Finally, here are a few guidelines fur successfully using modules in your Python programs:
 
-- Import modules at the start of your files. The [PEP 8](https://peps.python.org/pep-0008/#imports) [^pep8] guidelines recommend always importing modules at the top of a script file (and the same can be applied to a Jupyter notebook.
-- Avoid importing functions using wildcards. It is best not to import all functions from a module using the form `from X import *` (where `X` is a Python module) due to losing connections between the function and module it is sourced from.
-- Choose logical names when renaming on import. It is preferable to use standard names (e.g., `import pandas as pd`) or select logical shorter names (e.g., `import matplotlib as mpl`) when renaming on import.
-- Pay attention to possible name conflicts. When renaming imported modules or importing functions from modules, be careful that the names do not conflict with built-in Python functions (e.g., `import matplotlib as map` would conflict with the built-in Python function `map()`).
-
-Additional examples of best practices for using modules can be found in {doc}`the online extras </online-extras/python-tips/nb/python-extra-1-best-practices>`.
+- Import modules at the start of your files. The [PEP 8](https://peps.python.org/pep-0008/#imports) [^pep8] guidelines recommend always importing modules at the top of a script file (and the same can be applied to a Jupyter notebook).
+- Use `import module` by default (where `module` is the name of the Python module you want to use). This will maintain a clear connection between any functions from the module and their source (i.e., its name).
+- Avoid importing functions using wildcards. It is best not to import all functions from a module using the form `from module import *` (where `module` is a Python module) because you will lose the connection between the function and module it is sourced from (i.e., the bullet point above). In the event you want to use only one or a few functions from a module, you can import them using `from module import function`, where `module` is the name of the module and `function` is the function you want to import. Use this sparingly.
+- Use standard names when renaming on import. It is preferable to use standard names (e.g., `import pandas as pd`) when renaming on import. In case there is no standard name you can identify, you should select a logical shortened name for the imported module (e.g., `import matplotlib as mpl`).
+- Pay attention to possible name conflicts. When renaming imported modules or importing functions from modules, be careful that the names do not conflict with built-in Python functions (e.g., `import matplotlib as map` would conflict with the built-in Python function `map()`). Similarly, be careful to not give script files names that would conflict with module names (e.g., `random.py`) and do not define variables that conflict with module names (e.g., `math = 7`).
 <!-- #endregion -->
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
@@ -198,6 +197,7 @@ Additional examples of best practices for using modules can be found in {doc}`th
 [^matplotdocs]: <https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html>
 [^matplotlib]: <http://matplotlib.org/>
 [^module]: <https://docs.python.org/3/tutorial/modules.html#modules>
+[^moduletips]: <>
 [^package]: <https://docs.python.org/3/tutorial/modules.html#packages>
 [^pep8]: <https://peps.python.org/pep-0008/#imports>
 <!-- #endregion -->
