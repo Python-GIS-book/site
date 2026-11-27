@@ -197,7 +197,6 @@ Finally, here are a few guidelines fur successfully using modules in your Python
 [^matplotdocs]: <https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html>
 [^matplotlib]: <http://matplotlib.org/>
 [^module]: <https://docs.python.org/3/tutorial/modules.html#modules>
-[^moduletips]: <>
 [^package]: <https://docs.python.org/3/tutorial/modules.html#packages>
 [^pep8]: <https://peps.python.org/pep-0008/#imports>
 <!-- #endregion -->
