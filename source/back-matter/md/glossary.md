@@ -274,6 +274,9 @@ OpenStreetMap tag
 Optional parameter
   A function {term}`parameter` that does not need to be provided when calling the function in order to use it. Optional parameters will use default function values that are provided in the function definition in such cases.
 
+Package manager
+  Software that installs, updates, and removes Python packages (also known as {term}`libraries <Library>` or {term}`modules <Module>`). Package managers also handle resolving {term}`dependencies <Dependency>`, which means installing any other packages upon which the selected package depends on using to run.
+
 Parameter
   A variable listed within the parentheses of a function definition. Similar to an {term}`argument`.
 
