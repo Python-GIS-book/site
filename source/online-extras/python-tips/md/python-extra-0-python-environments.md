@@ -34,3 +34,11 @@ Here, we introduce a few good practices, terminology and approaches to ensure th
 ## Python package managers
 
 Before we can discuss ways to install and manage the versions of Python packages you might use, we first need to review the different {}Python package managers commonly used for this purpose. {term}`Package managers <Package manager>` in Python not only provide a way to install and update Python packages (also known as modules or libraries), but also take care of installing {term}`dependencies <Dependency>` and ensuring that all necessary dependencies are compatible with the currently installed version of Python and each other.
+
+| Package manager | Description | Package repository | Pros | Cons |
+|:--------------- |:----------- |:------------------ |:---- |:---- |
+| pip (+ venv)    | The built-in Python package installer | [PyPI](https://pypi.org) | Built-in | Cannot install conda packages | 
+| conda / mamba   | Description | [Anaconda](https://repo.anaconda.com), [conda-forge](https://conda-forge.org) | Pros | Cons | 
+| uv              | Description | [PyPI](https://pypi.org) | Pros | Cons | 
+| pixi            | Description | [Anaconda](https://repo.anaconda.com), [conda-forge](https://conda-forge.org) | Pros | Cons | 
+
