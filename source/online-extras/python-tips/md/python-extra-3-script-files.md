@@ -15,10 +15,10 @@ jupyter:
 # Using Python script files
 
 
-Though most of the book content focuses on using Jupyter Notebooks, it is not uncommon to use Python script files for data analysis. We introduced using script files in {doc}`Chapter 2.7 </part1/chapter-02/nb/06-writing-scripts>` and here we expand on that with some tips about how to format script files for improved readability and features you may want to include in your script files. In addition, we briefly comment on how to produce command-line interfaces for Python software you may develop.
+Though most of the book content focuses on using Jupyter Notebooks, it is not uncommon to use Python script files for data analysis. We introduced using script files in {doc}`Chapter 2.7 </part1/chapter-02/nb/06-writing-scripts>` and here we expand on that with some practical tips for using script files. These include how to format script files for improved readability, features you may want to include in your script files, organizing related script files for a project, and how to produce command-line interfaces for Python software you may develop.
 
 
-# GCP 4 - Writing our scripts the "right" way
+## Formatting tips for script files
 
 The script example for functions we have seen so far works, but one of the big advantages of using scripts is including features that make the code easier to read and understand.
 These include comments in the code that explain what the code does, but are not executed when the code is run.
@@ -28,7 +28,7 @@ Below are some suggestions to make sure your code is formatted nicely and easy t
 Note that we also suggest you follow [the PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
 
 <!-- #region -->
-## Inline comments
+### Include inline comments
 
 Inline comments are comments within the code that explain what certain lines of the code do.
 To you, it may seem obvious how the code works, but if you share it with another person perhaps they will not feel the same way.
@@ -54,7 +54,7 @@ It is best to get into the habit of adding comments as you write, especially if 
 <!-- #endregion -->
 
 <!-- #region -->
-## Use line breaks wisely
+### Use line breaks wisely
 
 *Line breaks*, or blank lines, in your scripts can greatly improve readability, and help divide different sections of the script.
 Perhaps it is obvious, but Python will ignore blank lines in a script.
@@ -75,7 +75,7 @@ print("The", stationName, "station is located at", stationLat, "N,", stationLong
 <!-- #endregion -->
 
 <!-- #region -->
-## Use a docstring
+### Use a docstring
 
 
 A documentation string, or a *docstring* a block of text that describes what a spesific method or module does and how to use it. Surprise surprise, PEP 8 contains more guidance about [documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings), and docstrings even have their own guide page: [PEP 257](https://www.python.org/dev/peps/pep-0257/).
@@ -115,9 +115,9 @@ Note that the closing quotes are on a line by themselves. It is also possible to
 <!-- #endregion -->
 
 <!-- #region -->
-## Advanced topics
+### Advanced tips
 
-### Adding a license
+#### Add a license
 
 Depending on what you aim to do with your script, you may want to include a formal software license in the docstring to state the conditions under which the code can be used or modified.
 There are many helpful web resources to [teach you about software licenses](https://tldrlegal.com/) and [how to choose a license](http://choosealicense.com/).
@@ -175,7 +175,7 @@ It is one way to protect your intellectual property from being used in ways you 
 <!-- #endregion -->
 
 <!-- #region -->
-### Starting with a shebang
+#### Start with a shebang
 
 Starting with a shebang is another thing to consider doing with your scripts.
 Why?
@@ -212,10 +212,23 @@ print("The", stationName, "station is located at", stationLat, "N,", stationLong
 We’ll leave it at that for now, but if you have questions let us know.
 <!-- #endregion -->
 
-<!-- #region jp-MarkdownHeadingCollapsed=true -->
-## Page summary
+#### Avoid running on import
+
+...
+
+
+### Summary
 
 As we continue in the course we will mostly be working in Jupyter notebooks rather than writing scripts.
 That said, we can still create simple docstrings for functions that provide short statements about how the function works, the parameters that are input, and the value that is returned.
 In the event you end up writing scripts for other courses or your thesis research, don't forget to include inline comments, blank lines, and a docstring!
-<!-- #endregion -->
+
+
+## Organizing project script files
+
+...
+
+
+## Creating a command-line script interface
+
+
