@@ -14,26 +14,13 @@ jupyter:
 
 # Using and maintaining Python environments 
 
-<!-- #region -->
+
 Here we present some useful tips for maintaining and/or updating Python environments. Note that we introduced how to install Python and to create the Python environment for this book in {doc}`Chapter 1.7 </part1/chapter-01/nb/06-installation>`. This online extra introduces the various package managers for Python and how to create and manage the Python packages installed for use on your own computer.
 
 
-
-Tips and tricks for working with Python installations and managing the conda environments. 
-
-Here, we introduce a few good practices, terminology and approaches to ensure that installing Python libraries is a smooth experience.
-
-- When installing Python and specific libraries for it, we recommend to create a  
-
-- When updating a library, if you face issues, it's often better to re-create the whole environment from scracth. 
-
-- Use configuration files to document and keep track of your packages installed in the virtual environment.
-
-<!-- #endregion -->
-
 ## Python package managers
 
-Before we can discuss ways to install and manage the versions of Python packages you might use, we first need to review the different {}Python package managers commonly used for this purpose. {term}`Package managers <Package manager>` in Python not only provide a way to install and update Python packages (also known as modules or libraries), but also take care of installing {term}`dependencies <Dependency>` and ensuring that all necessary dependencies are compatible with the currently installed version of Python and each other.
+Before we can discuss ways to install and manage the versions of Python packages you might use, we first need to review the different Python package managers commonly used for this purpose. {term}`Package managers <Package manager>` in Python not only provide a way to install and update Python packages (also known as modules or libraries), but also take care of installing {term}`dependencies <Dependency>` and ensuring that all necessary dependencies are compatible with the currently installed version of Python and each other.
 
 | Package manager | Description | Package repository | Pros | Cons |
 |:--------------- |:----------- |:------------------ |:---- |:---- |
@@ -42,3 +29,15 @@ Before we can discuss ways to install and manage the versions of Python packages
 | uv              | The super fast Python package manager | [PyPI](https://pypi.org) | Very fast, can create environments, includes {term}`lock file <Lock file>` support | Python-only packages (cannot install conda packages), install designed to be project-based and could be confusing at first | 
 | pixi            | The super fast package manager for conda packages | [Anaconda](https://repo.anaconda.com), [conda-forge](https://conda-forge.org/packages) | Very fast, installs both conda and PyPI packages, includes {term}`lock file <Lock file>` support | Install designed to be project-based and could be confusing at first | 
 
+As we provide a conda environment file 
+
+
+## Installing packages
+
+- When installing Python and specific libraries for it, we recommend to create a  
+- Use configuration files to document and keep track of your packages installed in the virtual environment.
+
+
+## Updating packages
+
+- When updating a library, if you face issues, it's often better to re-create the whole environment from scratch. 
